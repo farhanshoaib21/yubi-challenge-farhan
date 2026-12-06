@@ -1,9 +1,9 @@
 # Problem 2 – Illiquid Asset Valuation & Uncertainty Calibration
 
-**Candidate Name:** [YOUR FULL NAME]
-**Institution & Roll Identifier:** [VIT Vellore | YOUR REG NO]
+**Candidate Name:** Md Farhan Shoaib
+**Institution & Roll Identifier:** [VIT Vellore | 23BCE0667]
 **GitHub Repository Link:** [REPO URL]
-**Target Commit Hash:** [SHA]
+**Target Commit Hash:** SHA-1
 
 ## 1. Problem Definition
 Price bonds that have not traded, returning a point price plus a confidence interval whose stated coverage is *true*. Three things make this hard: labels exist only for liquid bonds (selection bias), noise is heavy-tailed and grows with illiquidity, and regimes drift.
