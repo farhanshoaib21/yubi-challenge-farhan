@@ -1,0 +1,36 @@
+
+=== A: shift to never-traded bonds, nominal 90% (mean/std over 5 market draws) ===
+          cov90        width_bps        interval_score        mae_bps        worst_bucket_cov         cov80         cov50       
+           mean    std      mean    std           mean    std    mean    std             mean    std   mean    std   mean    std
+method                                                                                                                          
+gaussian  0.769  0.006    42.853  0.780        132.945  3.269  16.006  0.246            0.597  0.014  0.679  0.004  0.430  0.006
+matrix    0.734  0.010    52.750  1.008        167.904  4.767  21.998  0.367            0.509  0.011  0.611  0.014  0.351  0.013
+mondrian  0.859  0.022    60.212  2.301        112.007  7.356  15.878  0.373            0.796  0.054  0.749  0.018  0.446  0.024
+split     0.845  0.024    58.010  2.676        113.365  7.922  15.878  0.373            0.781  0.057  0.738  0.020  0.441  0.026
+weighted  0.882  0.013    64.939  2.114        110.156  5.350  15.878  0.373            0.821  0.033  0.774  0.011  0.468  0.019
+
+=== B: stressed-regime stream, nominal 90% ===
+                                    cov_all        cov_last1000        worst_rolling500        median_width_bps       
+                                       mean    std         mean    std             mean    std             mean    std
+method                                                                                                                
+ACI (frozen scores)                   0.898  0.000        0.900  0.000            0.890  0.000        10000.000  0.000
+ACI + rolling recal (W=500, lag=25)   0.900  0.001        0.897  0.002            0.888  0.003          427.068  8.829
+static-split                          0.062  0.009        0.061  0.013            0.044  0.011           54.957  2.486
+
+=== C: pricing throughput / latency (1 core) ===
+batch_n                    5,000.000
+batch_seconds              0.501
+throughput_bonds_per_s     9,980.579
+single_p50_ms              13.808
+single_p99_ms              16.935
+schedule_share             0.457
+
+Sample valuations (clean price, 90% interval):
+ bond_id  price_point  price_lo  price_hi  ytm_point  spread_lo_bps  spread_hi_bps
+B0-00000      101.256    99.830   102.081      0.084        168.538        233.398
+B0-00001       99.397    98.822    99.698      0.073         90.072        138.130
+B0-00002       96.354    95.660    97.697      0.076         68.418        115.587
+B0-00004       98.857    98.257    99.554      0.076         96.318        139.557
+B0-00006      100.591   100.200   101.005      0.070         43.744        111.759
+
+wrote results/ (metrics.json, calibration.png) in 55s

@@ -1,0 +1,100 @@
+{
+  "A": {
+    "gaussian": {
+      "seed": 2.0,
+      "n": 6392.4,
+      "ci_lo": 0.7586,
+      "ci_hi": 0.7793,
+      "width_bps": 42.8534,
+      "interval_score": 132.9454,
+      "mae_bps": 16.0064,
+      "worst_bucket_cov": 0.5966,
+      "cov90": 0.7691,
+      "cov80": 0.6789,
+      "cov50": 0.4303
+    },
+    "matrix": {
+      "seed": 2.0,
+      "n": 6392.4,
+      "ci_lo": 0.7233,
+      "ci_hi": 0.745,
+      "width_bps": 52.7499,
+      "interval_score": 167.9038,
+      "mae_bps": 21.998,
+      "worst_bucket_cov": 0.509,
+      "cov90": 0.7343,
+      "cov80": 0.6113,
+      "cov50": 0.3509
+    },
+    "mondrian": {
+      "seed": 2.0,
+      "n": 6392.4,
+      "ci_lo": 0.8498,
+      "ci_hi": 0.8668,
+      "width_bps": 60.2119,
+      "interval_score": 112.0068,
+      "mae_bps": 15.8775,
+      "worst_bucket_cov": 0.7964,
+      "cov90": 0.8585,
+      "cov80": 0.7491,
+      "cov50": 0.4465
+    },
+    "split": {
+      "seed": 2.0,
+      "n": 6392.4,
+      "ci_lo": 0.8359,
+      "ci_hi": 0.8536,
+      "width_bps": 58.0102,
+      "interval_score": 113.3654,
+      "mae_bps": 15.8775,
+      "worst_bucket_cov": 0.781,
+      "cov90": 0.8449,
+      "cov80": 0.7377,
+      "cov50": 0.4413
+    },
+    "weighted": {
+      "seed": 2.0,
+      "n": 6392.4,
+      "ci_lo": 0.8735,
+      "ci_hi": 0.8893,
+      "width_bps": 64.9391,
+      "interval_score": 110.1565,
+      "mae_bps": 15.8775,
+      "worst_bucket_cov": 0.8207,
+      "cov90": 0.8816,
+      "cov80": 0.7741,
+      "cov50": 0.4676
+    }
+  },
+  "B": {
+    "ACI (frozen scores)": {
+      "seed": 2.0,
+      "cov_all": 0.8983,
+      "cov_last1000": 0.9,
+      "worst_rolling500": 0.89,
+      "median_width_bps": 10000.0
+    },
+    "ACI + rolling recal (W=500, lag=25)": {
+      "seed": 2.0,
+      "cov_all": 0.8998,
+      "cov_last1000": 0.8972,
+      "worst_rolling500": 0.8876,
+      "median_width_bps": 427.0679
+    },
+    "static-split": {
+      "seed": 2.0,
+      "cov_all": 0.0617,
+      "cov_last1000": 0.0608,
+      "worst_rolling500": 0.0444,
+      "median_width_bps": 54.9569
+    }
+  },
+  "C": {
+    "batch_n": 5000,
+    "batch_seconds": 0.500972954999952,
+    "throughput_bonds_per_s": 9980.578692118179,
+    "single_p50_ms": 13.807539999959317,
+    "single_p99_ms": 16.934805960046333,
+    "schedule_share": 0.4566273422885218
+  }
+}
